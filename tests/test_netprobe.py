@@ -10,6 +10,7 @@ class NetworkTests(unittest.TestCase):
         result = describe("192.0.2.42/24")
         self.assertEqual(result["network"], "192.0.2.0")
         self.assertEqual(result["addresses"], 256)
+        self.assertEqual(result["prefix"], 24)
         self.assertEqual(describe("2001:db8::/64")["version"], 6)
 
     def test_dns(self):

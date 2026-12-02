@@ -7,3 +7,5 @@
 5. Extensiones: implementa registro JSONL, comparación histórica, pruebas de errores DNS, y soporte de TLS. No confundir conectividad TCP con salud de una aplicación.
 
 Registra hipótesis, evidencia y conclusión por práctica.
+
+Una conexión TCP exitosa no garantiza que el servicio HTTP responda correctamente.

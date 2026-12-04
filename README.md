@@ -13,6 +13,8 @@ python -m netprobe tcp 127.0.0.1 8080
 python -m unittest discover -s tests -v
 ```
 
+El ejemplo DNS usa `localhost` para que no dependa de un dominio externo.
+
 La IP `192.0.2.42` pertenece a un bloque reservado para ejemplos de documentación.
 
 Para probar TCP, inicia un servidor local en otra terminal con `python -m http.server 8080 --bind 127.0.0.1`. El resultado se imprime como JSON. Un fallo TCP devuelve código 1. Usa únicamente sistemas propios o autorizados.

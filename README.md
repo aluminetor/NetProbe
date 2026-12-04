@@ -3,7 +3,7 @@
 CLI educativa en Python para aprender diagnóstico de redes: direccionamiento IPv4/IPv6, resolución DNS y conectividad TCP. Complementa un laboratorio AIOps al enfocarse en la obtención de evidencias técnicas.
 
 ## Uso
-Consulta los comandos disponibles con `python -m netprobe --help`.
+Consulta los comandos disponibles con `python -m netprobe --help` o la ayuda de un comando con `python -m netprobe subnet --help`.
 Python 3.10 o superior. No requiere paquetes externos. Desde la raíz:
 
 ```bash
